@@ -18,8 +18,7 @@
 * Link on homepage that redirects user to form
 * Form will validate email, username, and password before creation
 * if Form is accepted, redirects them to main Twiller feed
-* User can access their information and profile via the Profile Tab (with proper credentials)
-* User is now able to sign in and view tweets/comments/likes/followers
+* User is now able to sign in and view tweets/comments
 
 ## As a logged-in user, I want to be able to make a tweet with text and optional image so I can share with family and friends.
 ### _(Making a Tweet)_ 
@@ -37,50 +36,25 @@
 * Body of answer must have a minimum of 1 characters and does not allow posting of comments over 140 characters. 
 * Comments will be NOT be shown under each tweet. User must click the post to see all comments.
 
-## As a logged-in user, I want to be able to Like Posts so I can ensure others know I agree with them.
-### _(Likes on Tweets)_
-* Logged-in users will be able to add 1 'LIKE' by clicking on the not-filled-in-heart icon under to the pertaining post.
-* Logged-in users will be able to remove a previously liked post by clicking on the filled-in-heart icon under to the pertaining post.
-* Total Likes on posts are visible to all users
-
-## as a logged-in user, I want to be able to Retweet a post to share it with my followers.
-*** _(Retweets on Tweet_
-* Logged-in users will be able to add 1 'Retweet' by clicking on the not-filled-in-arrows icon under to the pertaining post.
-* Logged-in users will be able to remove a previously retweeted post by clicking on the filled-in-arrows icon under the pertaining post.
-* Total retweets on posts are visible to all users
-* Retweet posts the original post on the retweeter's feed, showing they retweeted it.
 
 # READ
 
-## As a user, I want to be able to access user profiles, including my own, so I can see the posts they've made to the site.
-### _(reading users' profile/s)_
-* I am able to click on a user's username on any post or comment in order to access their profile page.
-* I am able to view their posts and profile in separate route
-* I am able to see a single user's profile pic, username, full-name, tweet count, follower count, following count, choose to follow the user(or access settings on my own profile), view the user bio, view all tweets made by the user.
 
 ## As a user, I want to be able to see all the comments on a particular post so that I can see what others think.
 ### _(reading comments)_
 * I am able to view comments on a post, including the username of the user that commented.
 * I am able to see how many comments any given post has. 
-* I am able to see the how long ago the comment was made
 
-### _(reading tweets)_
-* I am able to view all tweets on my main feed for users I follow
-* I am able to click user profiles I don't follow so that I can see their tweets 
-* I am able to see how long ago the tweet was made.
 
-### _(reading likes)_
-* I am able to see the likes of the tweet when I see all tweets, or click on a particular tweet.
 
 # UPDATE
-## As an authorized user I may want to edit my tweet/user profile.
+## As an authorized user I may want to edit my tweet/comment
 
 ### _(updating tweet)_
 * I am able to edit the contents to a tweet I made.
 * An 'Edit Post' button appears that reveals an input field to add/edit am existing tweet belonging to the current signed in user
 
-### _(updating user profile)_ 
-* I am able to edit my own user profile details (bio, profile picture, full-name, link)
+
 
 
 ### DELETE
@@ -96,6 +70,42 @@
 * I am able to delete a comment I have added to an existing post
 * Deleting a comment will alter the total count of comments made on the post, but will not alter the original post's contents.
 * This action can not be undone.
+
+
+
+
+***
+
+### _(Future Implementations)_
+## As a logged-in user, I want to be able to Like Posts so I can ensure others know I agree with them.
+### _(Likes on Tweets)_
+* Logged-in users will be able to add 1 'LIKE' by clicking on the not-filled-in-heart icon under to the pertaining post.
+* Logged-in users will be able to remove a previously liked post by clicking on the filled-in-heart icon under to the pertaining post.
+* Total Likes on posts are visible to all users
+
+## as a logged-in user, I want to be able to Retweet a post to share it with my followers.
+*** _(Retweets on Tweet_
+* Logged-in users will be able to add 1 'Retweet' by clicking on the not-filled-in-arrows icon under to the pertaining post.
+* Logged-in users will be able to remove a previously retweeted post by clicking on the filled-in-arrows icon under the pertaining post.
+* Total retweets on posts are visible to all users
+* Retweet posts the original post on the retweeter's feed, showing they retweeted it.
+
+
+## As a user, I want to be able to access user profiles, including my own, so I can see the posts they've made to the site.
+### _(reading users' profile/s)_
+* I am able to click on a user's username on any post or comment in order to access their profile page.
+* I am able to view their posts and profile in separate route
+* I am able to see a single user's profile pic, username, full-name, tweet count, follower count, following count, choose to follow the user(or access settings on my own profile), view the user bio, view all tweets made by the user.
+
+
+### _(reading tweets)_
+* I am able to view all tweets on my main feed for users I follow
+* I am able to click user profiles I don't follow so that I can see their tweets 
+* I am able to see how long ago the tweet was made.
+
+
+### _(updating user profile)_ 
+* I am able to edit my own user profile details (bio, profile picture, full-name, link)
 
 ### _(deleting likes)_
 * I am able to delete a previous like by clicking on it again.
